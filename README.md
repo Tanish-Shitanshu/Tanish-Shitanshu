@@ -52,6 +52,7 @@ I'm a **3rd Year B.Tech CSE student at Shiv Nadar University** (Delhi NCR), rece
 
 | Project | What it does | Stack |
 |---|---|---|
+| [**Ayden**](https://github.com/Tanish-Shitanshu/ayden-times) | AI job-readiness simulator: graduates rehearse a first workday with Gemini-powered AI colleagues across four roles, then get a skill X-ray that quotes their own work and shows skill gaps and next steps, with Excel/PDF export; built for the Google DeepMind Startup Buildathon | TypeScript, React, Fastify, Gemini API, Firestore, Cloud Run |
 | [**CrudeCurve**](https://github.com/Tanish-Shitanshu/crudecurve) | WTI crude futures risk dashboard: validates Yahoo Finance contract data against business rules, stores it in SQLite, classifies contango/backwardation, computes historical-simulation VaR, runs SQL window-function analysis and exports Excel reports; pytest suite with GitHub Actions CI | Python, pandas, NumPy, SQLite, Plotly, Streamlit |
 | [**Darby**](https://github.com/Tanish-Shitanshu/darby) | AI browser agent that treats its own "done" as unproven: every plan step has an evidence contract checked by an independent verifier, with fail-closed policy gates, taint tracking against untrusted web content, red-team testing and hash-chained, signed audit receipts | TypeScript, React, Node.js, SQLite, Gemini API |
 | [**Vishwas**](https://github.com/Tanish-Shitanshu/sih2026-forecast-bust-detection) | AI system for NCMRWF (SIH 2026, PS 26079) that flags when a weather forecast is likely to fail badly (a "forecast bust") — LightGBM on historical reforecast data across 33 IMD subdivisions, 0.541 PR-AUC vs a 0.452 forecast-only baseline, catching 74.8% of large-magnitude misses | Python, LightGBM, SHAP, FastAPI |
@@ -65,6 +66,7 @@ I'm a **3rd Year B.Tech CSE student at Shiv Nadar University** (Delhi NCR), rece
 
 ### 🏆 Achievements
 
+- 🌟 **Regional Finalist**: Google DeepMind Startup Buildathon 2026 | Top 100 teams of **25,000+ registrations** *(ongoing)*
 - 🏆 **People's Choice Winner**: IIT Delhi × Amazon & I4C Raksham AI Cybersecurity Hackathon
 - 🥈 **2nd Place**: Build Arena Hackathon in collaboration with ElevenLabs, AdaL and Serverpod (finals at Microsoft Office, Noida)
 - 🌏 **Top 10 nationally**: La Trobe × Cisco AI City Modernisation Innovation Sprint 2026 (Australian High Commission)
@@ -77,6 +79,12 @@ I'm a **3rd Year B.Tech CSE student at Shiv Nadar University** (Delhi NCR), rece
 - 🤖 **Top 800**: Amazon ML Challenge 2026
 - 🥈 **2nd Rank (YouTube Star Award)** & **Top 100 in India**: SBI College Youth Ideathon, IIT Delhi 2025
 - 🎓 **2× Dean's List**: 9.83 GPA (Sem 1) & **10.0 GPA** (Sem 2), Manipal University Jaipur
+
+---
+
+### 📜 Certifications
+
+- 🌐 **Cisco Networking Academy**: Modern AI; Python; Getting Started with Cisco Packet Tracer
 
 ---
 
