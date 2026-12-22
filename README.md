@@ -17,7 +17,7 @@
 I'm a **3rd Year B.Tech CSE student at Shiv Nadar University** (Delhi NCR), recently completed an internship as a **Digital Engineering Intern at Airtel Xtelify**. I build backend and cloud systems, agentic AI products and data pipelines, from Spring Boot, Fastify and FastAPI services to Cloud Run deployments and React frontends.
 
 - 💼 **Digital Engineering Intern @ Airtel Xtelify** — Java, Spring Boot, REST APIs, Git workflows *(Completed)*
-- 🎓 **SNU** — B.Tech CSE | CGPA: **9.14**
+- 🎓 **SNU** — B.Tech CSE
 - 🧩 Recently built **Ayden** (AI workplace rehearsal platform on Cloud Run), **Darby** (verified-outcome AI browser agent) and **Vishwas** (forecast bust detection, SIH 2026)
 - 📚 Pursuing **IIT Madras B.S. in Data Science & Applications** (UGC-approved) alongside B.Tech
 - 🌱 Currently deepening: backend and cloud systems, agentic AI, data structures and algorithms
