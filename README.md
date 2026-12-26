@@ -60,13 +60,14 @@ I'm a **3rd Year B.Tech CSE student at Shiv Nadar University** (Delhi NCR), rece
 
 | Project | What it does | Stack |
 |---|---|---|
+| [**TradeMesh**](https://github.com/Deltasthicc/IRFinalProj) | RAG over financial filings (team project, CSD358 Information Retrieval): answers questions about 20 public companies from their 10-K annual reports and cites the exact passage; built the search side over 11,964 passages with BM25 from scratch, transformer embeddings, rank fusion and cross-encoder reranking, raising nDCG@10 from 0.699 to 0.828 on 20 held-out queries (LLM-judged) at about 110 ms each | Python, Hugging Face, Gemini API, Streamlit |
 | [**Ayden**](https://github.com/Tanish-Shitanshu/ayden-times) | AI job-readiness simulator: graduates rehearse a first workday with Gemini-powered AI colleagues across four roles, then get a skill X-ray that quotes their own work and shows skill gaps and next steps, with Excel/PDF export; built for the Google DeepMind Startup Buildathon | TypeScript, React, Fastify, Gemini API, Firestore, Cloud Run |
 | [**Darby**](https://github.com/Tanish-Shitanshu/darby) | AI browser agent that treats its own "done" as unproven: every plan step has an evidence contract checked by an independent verifier, with fail-closed policy gates, taint tracking against untrusted web content, 19 Zod-validated tools, hash-chained Ed25519-signed audit receipts, 105 unit tests and 23 end-to-end scenarios | TypeScript, React, Node.js, SQLite, Gemini API |
 | [**Vishwas**](https://github.com/Tanish-Shitanshu/sih2026-forecast-bust-detection) | Predicts when NCMRWF weather forecasts will fail badly (a "forecast bust"): pipeline over 23 years of reforecasts (91,080 rows) joined with IMD observations, a FastAPI backend with 20+ routes, JWT auth, 4 access roles, maker-checker approval and 60+ tests; the calibrated LightGBM model reaches 0.541 PR-AUC vs a 0.452 baseline and flags 74.8% of large misses | Python, LightGBM, SHAP, FastAPI |
 | [**Quantum Shield**](https://github.com/Tanish-Shitanshu/Quantum-Proof-Systems-Scanner-PNB) | Top 10 at PNB Cyber Security Hackathon 2026: post-quantum security scanner with TLS inspection, 100-point PQC risk scoring, CVE analysis and PDF reports; contributed the backend config, health endpoint, environment validation and build tooling | React, FastAPI, Python, Gemini API |
 | [**Jagruk**](https://github.com/Tanish-Shitanshu/jagruk) ([live](https://jagruk-bgiv.onrender.com)) | Voice game where a child learns by teaching Rohan, a visitor from another planet (Scaler × Wispr Flow voice hackathon): the child explains aloud, Rohan spots 20 common misconceptions, never says "wrong", draws the mistake and asks a question until the child fixes it; hands-free mic, Hindi and English with Bengali and Marathi in beta | React, Express, Node.js, Web Speech API, Docker |
 | [**Buy Together**](https://github.com/Tanish-Shitanshu/buy-together) ([live](https://buy-together-scx9.onrender.com/)) | Safe group buying with PayPal (PayPal AI Hackathon): shops pool one order, PayPal authorizes and holds each buyer's money separately and captures each exact share only after approval; an AI agent negotiates within every buyer's limit, a scam check reads each offer, and chat and voice work in 10 Indian languages | TypeScript, React, Express, PayPal Orders API, Sarvam AI |
-| [**Kahin Bhi Ticket**](https://github.com/Tanish-Shitanshu/kahin-bhi-ticket) | Surprise train trips (Theme Award, SBI Youth Ideathon 2026): give your dates, budget and mood, pick one of three sealed envelopes with an all-in price, and learn the town 48 hours before you leave; one ticket covers the train both ways, a homestay, the station auto and a local craft. Concept prototype on sample data | TypeScript, React, Node.js, Hono, SQLite |
+| **Kahin Bhi Ticket** | Surprise train trips (Theme Award, SBI Youth Ideathon 2026): give your dates, budget and mood, pick one of three sealed envelopes with an all-in price, and learn the town 48 hours before you leave; one ticket covers the train both ways, a homestay, the station auto and a local craft. Concept prototype on sample data | TypeScript, React, Node.js, Hono, SQLite |
 | [**Mini Chess AI Lab**](https://github.com/Tanish-Shitanshu/minichess-ai) | Course project (CSD311 AI): five Gardner 5x5 minichess agents compared at equal compute — alpha-beta, MCTS, TDLeaf reinforcement learning, genetic-algorithm evaluation and AlphaZero-style self-play — validated against Fairy-Stockfish | C++, Python, Flask, NumPy |
 | [**CrudeCurve**](https://github.com/Tanish-Shitanshu/crudecurve) | WTI crude futures risk dashboard: validates Yahoo Finance contract data against business rules, stores it in SQLite, classifies contango/backwardation, computes historical-simulation VaR, runs SQL window-function analysis and exports Excel reports; pytest suite with GitHub Actions CI | Python, pandas, NumPy, SQLite, Plotly, Streamlit |
 | [**Annadata FarmVeda**](https://github.com/Tanish-Shitanshu/Annadata-FarmVeda) *(In Progress)* | Human-in-the-loop AI farming companion — turns live weather data into sowing, irrigation and risk guidance; crop recommendation, climate risk/yield estimates, crop health scanner, AI chat, govt scheme matching, 13-language interface | Python, Streamlit, Gemini AI, SQLite |
@@ -89,7 +90,7 @@ I'm a **3rd Year B.Tech CSE student at Shiv Nadar University** (Delhi NCR), rece
 - 🔐 **Top 10**: Punjab National Bank Cyber Security Hackathon 2026
 - 🚀 **Top 15 of 200+**: GoDaddy Airo Buildathon 2026
 - 🏁 **Top 30 of 500+ teams** (1,500+ participants): GrandPrix 2026 Hackathon; finals held at Paytm office
-- 🤖 **Top 800**: Amazon ML Challenge 2026
+- 🤖 **Rank 842**: Amazon ML Challenge 2026
 - 🥈 **2nd Rank (YouTube Star Award)** & **Top 100 in India**: SBI College Youth Ideathon, IIT Delhi 2025
 - 🎓 **2× Dean's List**: 9.83 GPA (Sem 1) & **10.0 GPA** (Sem 2), Manipal University Jaipur
 
@@ -100,18 +101,6 @@ I'm a **3rd Year B.Tech CSE student at Shiv Nadar University** (Delhi NCR), rece
 - ☁️ **AWS Academy**: Cloud Foundations; Cloud Architecting
 - 🌐 **Cisco Networking Academy**: Modern AI; Python; Getting Started with Cisco Packet Tracer
 - 🤖 **Microsoft AI Skills Fest 2026**
-
----
-
-### 📊 GitHub Stats
-
-<div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=Tanish-Shitanshu&show_icons=true&theme=tokyonight&hide_border=true" />
-&nbsp;&nbsp;
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Tanish-Shitanshu&layout=compact&theme=tokyonight&hide_border=true&langs_count=7" />
-
-</div>
 
 ---
 
